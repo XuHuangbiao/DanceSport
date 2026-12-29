@@ -1,0 +1,379 @@
+id,name
+0,a video of abseiling
+1,a video of archery
+2,a video of arm wrestling
+3,a video of bench pressing
+4,a video of biking through snow
+5,a video of bobsledding
+6,a video of bowling
+7,a video of canoeing or kayaking
+8,a video of capoeira
+9,a video of catching or throwing baseball
+10,a video of catching or throwing frisbee
+11,a video of catching or throwing softball
+12,a video of clean and jerk
+13,a video of deadlifting
+14,a video of disc golfing
+15,a video of dodgeball
+16,a video of doing aerobics
+17,a video of dribbling basketball
+18,a video of dunking basketball
+19,a video of exercising arm
+20,a video of exercising with an exercise ball
+21,a video of fencing (sport)
+22,a video of golf chipping
+23,a video of golf driving
+24,a video of golf putting
+25,a video of gymnastics tumbling
+26,a video of hammer throw
+27,a video of hitting baseball
+28,a video of high jump
+29,a video of high kick
+30,a video of hurdling
+31,a video of hurling (sport)
+32,a video of ice climbing
+33,a video of ice fishing
+34,a video of ice skating
+35,a video of javelin throw
+36,a video of jetskiing
+37,a video of jogging
+38,a video of juggling soccer ball
+39,a video of kicking field goal
+40,a video of kicking soccer ball
+41,a video of kitesurfing
+42,a video of long jump
+43,a video of lunge
+44,a video of mountain climber (exercise)
+45,a video of motorcycling
+46,a video of paragliding
+47,a video of parasailing
+48,a video of parkour
+49,a video of passing American football (in game)
+50,a video of passing American football (not in game)
+51,a video of playing American football
+52,a video of playing badminton
+53,a video of playing basketball
+54,a video of playing cricket
+55,a video of playing field hockey
+56,a video of playing ice hockey
+57,a video of playing kickball
+58,a video of playing paintball
+59,a video of playing squash or racquetball
+60,a video of playing tennis
+61,a video of playing volleyball
+62,a video of pole vault
+63,a video of punching bag
+64,a video of punching person (boxing)
+65,a video of pull ups
+66,a video of push up
+67,a video of rock climbing
+68,a video of roller skating
+69,a video of running on treadmill
+70,a video of sailing
+71,a video of scuba diving
+72,a video of shooting basketball
+73,a video of shooting goal (soccer)
+74,a video of shot put
+75,a video of side kick
+76,a video of ski jumping
+77,a video of skiing (not slalom or crosscountry)
+78,a video of skiing crosscountry
+79,a video of skiing slalom
+80,a video of skipping rope
+81,a video of skydiving
+82,a video of slacklining
+83,a video of sled dog racing
+84,a video of snatch weight lifting
+85,a video of snorkeling
+86,a video of snowboarding
+87,a video of snowkiting
+88,a video of snowmobiling
+89,a video of somersaulting
+90,a video of springboard diving
+91,a video of squat
+92,a video of surfing water
+93,a video of swimming backstroke
+94,a video of swimming breast stroke
+95,a video of swimming butterfly stroke
+96,a video of sword fighting
+97,a video of tai chi
+98,a video of throwing axe
+99,a video of throwing discus
+100,a video of tobogganing
+101,a video of triple jump
+102,a video of vault
+103,a video of water skiing
+104,a video of windsurfing
+105,a video of wrestling
+106,a video of yoga
+107,a video of zumba
+108,a music suitable for abseiling
+109,a music suitable for archery
+110,a music suitable for arm wrestling
+111,a music suitable for bench pressing
+112,a music suitable for biking through snow
+113,a music suitable for bobsledding
+114,a music suitable for bowling
+115,a music suitable for canoeing or kayaking
+116,a music suitable for capoeira
+117,a music suitable for catching or throwing baseball
+118,a music suitable for catching or throwing frisbee
+119,a music suitable for catching or throwing softball
+120,a music suitable for clean and jerk
+121,a music suitable for deadlifting
+122,a music suitable for disc golfing
+123,a music suitable for dodgeball
+124,a music suitable for doing aerobics
+125,a music suitable for dribbling basketball
+126,a music suitable for dunking basketball
+127,a music suitable for exercising arm
+128,a music suitable for exercising with an exercise ball
+129,a music suitable for fencing (sport)
+130,a music suitable for golf chipping
+131,a music suitable for golf driving
+132,a music suitable for golf putting
+133,a music suitable for gymnastics tumbling
+134,a music suitable for hammer throw
+135,a music suitable for hitting baseball
+136,a music suitable for high jump
+137,a music suitable for high kick
+138,a music suitable for hurdling
+139,a music suitable for hurling (sport)
+140,a music suitable for ice climbing
+141,a music suitable for ice fishing
+142,a music suitable for ice skating
+143,a music suitable for javelin throw
+144,a music suitable for jetskiing
+145,a music suitable for jogging
+146,a music suitable for juggling soccer ball
+147,a music suitable for kicking field goal
+148,a music suitable for kicking soccer ball
+149,a music suitable for kitesurfing
+150,a music suitable for long jump
+151,a music suitable for lunge
+152,a music suitable for mountain climber (exercise)
+153,a music suitable for motorcycling
+154,a music suitable for paragliding
+155,a music suitable for parasailing
+156,a music suitable for parkour
+157,a music suitable for passing American football (in game)
+158,a music suitable for passing American football (not in game)
+159,a music suitable for playing American football
+160,a music suitable for playing badminton
+161,a music suitable for playing basketball
+162,a music suitable for playing cricket
+163,a music suitable for playing field hockey
+164,a music suitable for playing ice hockey
+165,a music suitable for playing kickball
+166,a music suitable for playing paintball
+167,a music suitable for playing squash or racquetball
+168,a music suitable for playing tennis
+169,a music suitable for playing volleyball
+170,a music suitable for pole vault
+171,a music suitable for punching bag
+172,a music suitable for punching person (boxing)
+173,a music suitable for pull ups
+174,a music suitable for push up
+175,a music suitable for rock climbing
+176,a music suitable for roller skating
+177,a music suitable for running on treadmill
+178,a music suitable for sailing
+179,a music suitable for scuba diving
+180,a music suitable for shooting basketball
+181,a music suitable for shooting goal (soccer)
+182,a music suitable for shot put
+183,a music suitable for side kick
+184,a music suitable for ski jumping
+185,a music suitable for skiing (not slalom or crosscountry)
+186,a music suitable for skiing crosscountry
+187,a music suitable for skiing slalom
+188,a music suitable for skipping rope
+189,a music suitable for skydiving
+190,a music suitable for slacklining
+191,a music suitable for sled dog racing
+192,a music suitable for snatch weight lifting
+193,a music suitable for snorkeling
+194,a music suitable for snowboarding
+195,a music suitable for snowkiting
+196,a music suitable for snowmobiling
+197,a music suitable for somersaulting
+198,a music suitable for springboard diving
+199,a music suitable for squat
+200,a music suitable for surfing water
+201,a music suitable for swimming backstroke
+202,a music suitable for swimming breast stroke
+203,a music suitable for swimming butterfly stroke
+204,a music suitable for sword fighting
+205,a music suitable for tai chi
+206,a music suitable for throwing axe
+207,a music suitable for throwing discus
+208,a music suitable for tobogganing
+209,a music suitable for triple jump
+210,a music suitable for vault
+211,a music suitable for water skiing
+212,a music suitable for windsurfing
+213,a music suitable for wrestling
+214,a music suitable for yoga
+215,a music suitable for zumba
+216,a video of women's solo technical artistic swimming
+217,a video of women's solo free artistic swimming
+218,a video of men's solo technical artistic swimming
+219,a video of men's solo free artistic swimming
+220,a video of women's duet technical artistic swimming
+221,a video of women's duet free artistic swimming
+222,a video of mixed duet technical artistic swimming
+223,a video of mixed duet free artistic swimming
+224,a video of team technical artistic swimming
+225,a video of team free artistic swimming
+226,a video of team acrobatic routine artistic swimming
+227,a video of team free combination artistic swimming
+228,a video of team highlight routine artistic swimming
+229,a video of olympic team artistic swimming competition
+230,a video of world championships team artistic swimming
+231,a video of world cup team artistic swimming
+232,a video of junior team artistic swimming competition
+233,a video of artistic swimming figures competition
+234,a video of artistic swimming technical required elements routine
+235,a video of artistic swimming free hybrid showcase
+236,a video of artistic swimming synchronized deck choreography
+237,a video of artistic swimming group formation routine
+238,a video of artistic swimming gala exhibition
+239,a video of mixed team technical artistic swimming
+240,a video of mixed team free artistic swimming
+241,a video of duet synchronized pattern swimming
+242,a video of team cadence action artistic swimming
+243,a video of team floating pattern artistic swimming
+244,a video of team underwater acrobatic highlight
+245,a video of synchronized water ballet ensemble performance
+246,a music suitable for women's solo technical artistic swimming
+247,a music suitable for women's solo free artistic swimming
+248,a music suitable for men's solo technical artistic swimming
+249,a music suitable for men's solo free artistic swimming
+250,a music suitable for women's duet technical artistic swimming
+251,a music suitable for women's duet free artistic swimming
+252,a music suitable for mixed duet technical artistic swimming
+253,a music suitable for mixed duet free artistic swimming
+254,a music suitable for team technical artistic swimming
+255,a music suitable for team free artistic swimming
+256,a music suitable for team acrobatic routine artistic swimming
+257,a music suitable for team free combination artistic swimming
+258,a music suitable for team highlight routine artistic swimming
+259,a music suitable for olympic team artistic swimming competition
+260,a music suitable for world championships team artistic swimming
+261,a music suitable for world cup team artistic swimming
+262,a music suitable for junior team artistic swimming competition
+263,a music suitable for artistic swimming figures competition
+264,a music suitable for artistic swimming technical required elements routine
+265,a music suitable for artistic swimming free hybrid showcase
+266,a music suitable for artistic swimming synchronized deck choreography
+267,a music suitable for artistic swimming group formation routine
+268,a music suitable for artistic swimming gala exhibition
+269,a music suitable for mixed team technical artistic swimming
+270,a music suitable for mixed team free artistic swimming
+271,a music suitable for duet synchronized pattern swimming
+272,a music suitable for team cadence action artistic swimming
+273,a music suitable for team floating pattern artistic swimming
+274,a music suitable for team underwater acrobatic highlight
+275,a music suitable for synchronized water ballet ensemble performance
+276,a video of eggbeater kick in artistic swimming
+277,a video of support sculling hand movement
+278,a video of head-first propulsion sculling
+279,a video of torpedo sculling movement
+280,a video of synchronized stroke swimming transition
+281,a video of deck work choreography before pool entry
+282,a video of synchronized dive entry into pool
+283,a video of back layout body position
+284,a video of front layout body position
+285,a video of ballet leg vertical extension
+286,a video of double ballet leg position
+287,a video of flamingo bent knee position
+288,a video of inverted vertical body position
+289,a video of front pike body position
+290,a video of back pike body position
+291,a video of fishtail leg split position
+292,a video of knight arched leg position
+293,a video of crane bent leg vertical position
+294,a video of surface arch body position
+295,a video of split position at water surface
+296,a video of barracuda vertical thrust
+297,a video of rocket vertical thrust
+298,a video of explosive vertical boost out of water
+299,a video of underwater hybrid leg sequence
+300,a video of continuous vertical spin rotation
+301,a video of combined spin with rapid twist
+302,a video of ascending and descending twist
+303,a video of walkout front leg transition
+304,a video of walkout back leg transition
+305,a video of surface somersault tuck transition
+306,a video of upper body arm choreography above water
+307,a video of airborne acrobatic throw and catch
+308,a video of airborne acrobatic jump with somersault
+309,a video of balance acrobatic lift on teammates
+310,a video of platform acrobatic pose on base
+311,a video of combined acrobatic lift and airborne release
+312,a video of vertical stack acrobatic formation
+313,a video of synchronized geometric group formation
+314,a video of smooth pool pattern transition
+315,a video of linked floating star and circle pattern
+316,a video of cadence action sequential wave movement
+317,a video of mirror and unison team synchronization
+318,a music suitable for eggbeater kick in artistic swimming
+319,a music suitable for support sculling hand movement
+320,a music suitable for head-first propulsion sculling
+321,a music suitable for torpedo sculling movement
+322,a music suitable for synchronized stroke swimming transition
+323,a music suitable for deck work choreography before pool entry
+324,a music suitable for synchronized dive entry into pool
+325,a music suitable for back layout body position
+326,a music suitable for front layout body position
+327,a music suitable for ballet leg vertical extension
+328,a music suitable for double ballet leg position
+329,a music suitable for flamingo bent knee position
+330,a music suitable for inverted vertical body position
+331,a music suitable for front pike body position
+332,a music suitable for back pike body position
+333,a music suitable for fishtail leg split position
+334,a music suitable for knight arched leg position
+335,a music suitable for crane bent leg vertical position
+336,a music suitable for surface arch body position
+337,a music suitable for split position at water surface
+338,a music suitable for barracuda vertical thrust
+339,a music suitable for rocket vertical thrust
+340,a music suitable for explosive vertical boost out of water
+341,a music suitable for underwater hybrid leg sequence
+342,a music suitable for continuous vertical spin rotation
+343,a music suitable for combined spin with rapid twist
+344,a music suitable for ascending and descending twist
+345,a music suitable for walkout front leg transition
+346,a music suitable for walkout back leg transition
+347,a music suitable for surface somersault tuck transition
+348,a music suitable for upper body arm choreography above water
+349,a music suitable for airborne acrobatic throw and catch
+350,a music suitable for airborne acrobatic jump with somersault
+351,a music suitable for balance acrobatic lift on teammates
+352,a music suitable for platform acrobatic pose on base
+353,a music suitable for combined acrobatic lift and airborne release
+354,a music suitable for vertical stack acrobatic formation
+355,a music suitable for synchronized geometric group formation
+356,a music suitable for smooth pool pattern transition
+357,a music suitable for linked floating star and circle pattern
+358,a music suitable for cadence action sequential wave movement
+359,a music suitable for mirror and unison team synchronization
+360,a video of bad action performance without fitting music
+361,a video of bad action performance with fitting music
+362,a video of poor action performance without fitting music
+363,a video of poor action performance with fitting music
+364,a video of fair action performance without fitting music
+365,a video of fair action performance with fitting music
+366,a video of good action performance without fitting music
+367,a video of good action performance with fitting music
+368,a video of excellent action performance without fitting music
+369,a video of excellent action performance with fitting music
+370,a video of perfect action performance without fitting music
+371,a video of perfect action performance with fitting music
+372,a video of bad action performance
+373,a video of poor action performance
+374,a video of fair action performance
+375,a video of good action performance
+376,a video of excellent action performance
+377,a video of perfect action performance

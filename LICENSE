@@ -1,0 +1,42 @@
+MIT License (Source Code Only)
+
+Copyright (c) 2026 Huangbiao Xu, Huanqi Wu, Xiao Ke, Rui Xu, and Yuxin Peng
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+DATASET ASSETS NOTICE
+================================================================================
+
+The MIT License above applies ONLY to the source code, training/evaluation
+scripts, and prompt templates in this repository.
+
+The DanceSport dataset assets — including publicly hosted split JSON files,
+score tables, and de-identified grouping metadata in this repository, as well
+as gated pre-extracted modality features (VST, AST), 2D/3D skeleton sequences,
+and textual commentary — are NOT covered by the MIT License. By downloading or
+using any public or gated DanceSport dataset files, users agree to use them
+strictly for non-commercial academic research and are prohibited from commercial
+use, athlete re-identification, or biometric/identity profiling (see
+DATA_USAGE_AGREEMENT.md).
+
+Raw broadcast competition videos and commercial music recordings remain the
+property of their respective rights holders (including the World DanceSport
+Federation and music copyright owners) and are NOT hosted or redistributed in
+this repository.

@@ -1,0 +1,403 @@
+id,name
+0,a video of abseiling
+1,a video of archery
+2,a video of arm wrestling
+3,a video of bench pressing
+4,a video of biking through snow
+5,a video of bobsledding
+6,a video of bowling
+7,a video of canoeing or kayaking
+8,a video of capoeira
+9,a video of catching or throwing baseball
+10,a video of catching or throwing frisbee
+11,a video of catching or throwing softball
+12,a video of clean and jerk
+13,a video of deadlifting
+14,a video of disc golfing
+15,a video of dodgeball
+16,a video of doing aerobics
+17,a video of dribbling basketball
+18,a video of dunking basketball
+19,a video of exercising arm
+20,a video of exercising with an exercise ball
+21,a video of fencing (sport)
+22,a video of golf chipping
+23,a video of golf driving
+24,a video of golf putting
+25,a video of gymnastics tumbling
+26,a video of hammer throw
+27,a video of hitting baseball
+28,a video of high jump
+29,a video of high kick
+30,a video of hurdling
+31,a video of hurling (sport)
+32,a video of ice climbing
+33,a video of ice fishing
+34,a video of ice skating
+35,a video of javelin throw
+36,a video of jetskiing
+37,a video of jogging
+38,a video of juggling soccer ball
+39,a video of kicking field goal
+40,a video of kicking soccer ball
+41,a video of kitesurfing
+42,a video of long jump
+43,a video of lunge
+44,a video of mountain climber (exercise)
+45,a video of motorcycling
+46,a video of paragliding
+47,a video of parasailing
+48,a video of parkour
+49,a video of passing American football (in game)
+50,a video of passing American football (not in game)
+51,a video of playing American football
+52,a video of playing badminton
+53,a video of playing basketball
+54,a video of playing cricket
+55,a video of playing field hockey
+56,a video of playing ice hockey
+57,a video of playing kickball
+58,a video of playing paintball
+59,a video of playing squash or racquetball
+60,a video of playing tennis
+61,a video of playing volleyball
+62,a video of pole vault
+63,a video of punching bag
+64,a video of punching person (boxing)
+65,a video of pull ups
+66,a video of push up
+67,a video of rock climbing
+68,a video of roller skating
+69,a video of running on treadmill
+70,a video of sailing
+71,a video of scuba diving
+72,a video of shooting basketball
+73,a video of shooting goal (soccer)
+74,a video of shot put
+75,a video of side kick
+76,a video of ski jumping
+77,a video of skiing (not slalom or crosscountry)
+78,a video of skiing crosscountry
+79,a video of skiing slalom
+80,a video of skipping rope
+81,a video of skydiving
+82,a video of slacklining
+83,a video of sled dog racing
+84,a video of snatch weight lifting
+85,a video of snorkeling
+86,a video of snowboarding
+87,a video of snowkiting
+88,a video of snowmobiling
+89,a video of somersaulting
+90,a video of springboard diving
+91,a video of squat
+92,a video of surfing water
+93,a video of swimming backstroke
+94,a video of swimming breast stroke
+95,a video of swimming butterfly stroke
+96,a video of sword fighting
+97,a video of tai chi
+98,a video of throwing axe
+99,a video of throwing discus
+100,a video of tobogganing
+101,a video of triple jump
+102,a video of vault
+103,a video of water skiing
+104,a video of windsurfing
+105,a video of wrestling
+106,a video of yoga
+107,a video of zumba
+108,a music suitable for abseiling
+109,a music suitable for archery
+110,a music suitable for arm wrestling
+111,a music suitable for bench pressing
+112,a music suitable for biking through snow
+113,a music suitable for bobsledding
+114,a music suitable for bowling
+115,a music suitable for canoeing or kayaking
+116,a music suitable for capoeira
+117,a music suitable for catching or throwing baseball
+118,a music suitable for catching or throwing frisbee
+119,a music suitable for catching or throwing softball
+120,a music suitable for clean and jerk
+121,a music suitable for deadlifting
+122,a music suitable for disc golfing
+123,a music suitable for dodgeball
+124,a music suitable for doing aerobics
+125,a music suitable for dribbling basketball
+126,a music suitable for dunking basketball
+127,a music suitable for exercising arm
+128,a music suitable for exercising with an exercise ball
+129,a music suitable for fencing (sport)
+130,a music suitable for golf chipping
+131,a music suitable for golf driving
+132,a music suitable for golf putting
+133,a music suitable for gymnastics tumbling
+134,a music suitable for hammer throw
+135,a music suitable for hitting baseball
+136,a music suitable for high jump
+137,a music suitable for high kick
+138,a music suitable for hurdling
+139,a music suitable for hurling (sport)
+140,a music suitable for ice climbing
+141,a music suitable for ice fishing
+142,a music suitable for ice skating
+143,a music suitable for javelin throw
+144,a music suitable for jetskiing
+145,a music suitable for jogging
+146,a music suitable for juggling soccer ball
+147,a music suitable for kicking field goal
+148,a music suitable for kicking soccer ball
+149,a music suitable for kitesurfing
+150,a music suitable for long jump
+151,a music suitable for lunge
+152,a music suitable for mountain climber (exercise)
+153,a music suitable for motorcycling
+154,a music suitable for paragliding
+155,a music suitable for parasailing
+156,a music suitable for parkour
+157,a music suitable for passing American football (in game)
+158,a music suitable for passing American football (not in game)
+159,a music suitable for playing American football
+160,a music suitable for playing badminton
+161,a music suitable for playing basketball
+162,a music suitable for playing cricket
+163,a music suitable for playing field hockey
+164,a music suitable for playing ice hockey
+165,a music suitable for playing kickball
+166,a music suitable for playing paintball
+167,a music suitable for playing squash or racquetball
+168,a music suitable for playing tennis
+169,a music suitable for playing volleyball
+170,a music suitable for pole vault
+171,a music suitable for punching bag
+172,a music suitable for punching person (boxing)
+173,a music suitable for pull ups
+174,a music suitable for push up
+175,a music suitable for rock climbing
+176,a music suitable for roller skating
+177,a music suitable for running on treadmill
+178,a music suitable for sailing
+179,a music suitable for scuba diving
+180,a music suitable for shooting basketball
+181,a music suitable for shooting goal (soccer)
+182,a music suitable for shot put
+183,a music suitable for side kick
+184,a music suitable for ski jumping
+185,a music suitable for skiing (not slalom or crosscountry)
+186,a music suitable for skiing crosscountry
+187,a music suitable for skiing slalom
+188,a music suitable for skipping rope
+189,a music suitable for skydiving
+190,a music suitable for slacklining
+191,a music suitable for sled dog racing
+192,a music suitable for snatch weight lifting
+193,a music suitable for snorkeling
+194,a music suitable for snowboarding
+195,a music suitable for snowkiting
+196,a music suitable for snowmobiling
+197,a music suitable for somersaulting
+198,a music suitable for springboard diving
+199,a music suitable for squat
+200,a music suitable for surfing water
+201,a music suitable for swimming backstroke
+202,a music suitable for swimming breast stroke
+203,a music suitable for swimming butterfly stroke
+204,a music suitable for sword fighting
+205,a music suitable for tai chi
+206,a music suitable for throwing axe
+207,a music suitable for throwing discus
+208,a music suitable for tobogganing
+209,a music suitable for triple jump
+210,a music suitable for vault
+211,a music suitable for water skiing
+212,a music suitable for windsurfing
+213,a music suitable for wrestling
+214,a music suitable for yoga
+215,a music suitable for zumba
+216,a video of men's 10m platform diving
+217,a video of women's 10m platform diving
+218,a video of men's synchronized 3m springboard diving
+219,a video of women's synchronized 3m springboard diving
+220,a video of mixed synchronized 3m springboard diving
+221,a video of men's synchronized 10m platform diving
+222,a video of women's synchronized 10m platform diving
+223,a video of mixed synchronized 10m platform diving
+224,a video of men's 3m springboard diving
+225,a video of women's 3m springboard diving
+226,a video of men's artistic gymnastics vault
+227,a video of women's artistic gymnastics vault
+228,a video of gymnastics handspring vault event
+229,a video of gymnastics yurchenko round-off entry vault
+230,a video of gymnastics tsukahara entry vault
+231,a video of gymnastics kasamatsu twisting vault
+232,a video of gymnastics vault with forward salto
+233,a video of gymnastics vault with backward salto
+234,a video of gymnastics vault apparatus final
+235,a video of men's freeski big air competition
+236,a video of women's freeski big air competition
+237,a video of olympic freeski big air final
+238,a video of world cup freeski big air event
+239,a video of freeski big air double cork event
+240,a video of freeski big air triple cork event
+241,a video of freeski slopestyle jump competition
+242,a video of freestyle skiing aerials jump competition
+243,a video of freeski halfpipe jump competition
+244,a video of men's snowboard big air competition
+245,a video of women's snowboard big air competition
+246,a video of olympic snowboard big air final
+247,a video of world cup snowboard big air event
+248,a video of snowboard big air double cork event
+249,a video of snowboard big air triple cork event
+250,a video of snowboard slopestyle jump competition
+251,a video of snowboard halfpipe jump competition
+252,a music suitable for men's 10m platform diving
+253,a music suitable for women's 10m platform diving
+254,a music suitable for men's synchronized 3m springboard diving
+255,a music suitable for women's synchronized 3m springboard diving
+256,a music suitable for mixed synchronized 3m springboard diving
+257,a music suitable for men's synchronized 10m platform diving
+258,a music suitable for women's synchronized 10m platform diving
+259,a music suitable for mixed synchronized 10m platform diving
+260,a music suitable for men's 3m springboard diving
+261,a music suitable for women's 3m springboard diving
+262,a music suitable for men's artistic gymnastics vault
+263,a music suitable for women's artistic gymnastics vault
+264,a music suitable for gymnastics handspring vault event
+265,a music suitable for gymnastics yurchenko round-off entry vault
+266,a music suitable for gymnastics tsukahara entry vault
+267,a music suitable for gymnastics kasamatsu twisting vault
+268,a music suitable for gymnastics vault with forward salto
+269,a music suitable for gymnastics vault with backward salto
+270,a music suitable for gymnastics vault apparatus final
+271,a music suitable for men's freeski big air competition
+272,a music suitable for women's freeski big air competition
+273,a music suitable for olympic freeski big air final
+274,a music suitable for world cup freeski big air event
+275,a music suitable for freeski big air double cork event
+276,a music suitable for freeski big air triple cork event
+277,a music suitable for freeski slopestyle jump competition
+278,a music suitable for freestyle skiing aerials jump competition
+279,a music suitable for freeski halfpipe jump competition
+280,a music suitable for men's snowboard big air competition
+281,a music suitable for women's snowboard big air competition
+282,a music suitable for olympic snowboard big air final
+283,a music suitable for world cup snowboard big air event
+284,a music suitable for snowboard big air double cork event
+285,a music suitable for snowboard big air triple cork event
+286,a music suitable for snowboard slopestyle jump competition
+287,a music suitable for snowboard halfpipe jump competition
+288,a video of springboard hurdle and press take-off
+289,a video of platform armstand balance and take-off
+290,a video of forward and inward diving somersault
+291,a video of backward and reverse diving somersault
+292,a video of mid-air twisting dive rotation
+293,a video of tight tuck body position in diving
+294,a video of closed pike body position in diving
+295,a video of straight body extension in diving
+296,a video of aerial come-out before water entry
+297,a video of vertical rip water entry with minimal splash
+298,a video of synchronized diving take-off and flight trajectory
+299,a video of simultaneous synchronized water entry
+300,a video of high-speed runway approach to springboard
+301,a video of round-off entry onto vaulting springboard
+302,a video of explosive springboard hurdle take-off
+303,a video of pre-flight body alignment to vaulting table
+304,a video of two-hand block and repulsion off vaulting table
+305,a video of post-flight amplitude height and distance
+306,a video of tucked salto rotation in vault post-flight
+307,a video of piked salto rotation in vault post-flight
+308,a video of stretched layout salto in vault post-flight
+309,a video of longitudinal body twisting in vault post-flight
+310,a video of controlled stuck landing on vault mat
+311,a video of landing within centerline corridor bounds
+312,a video of forward approach and pop off ski jump
+313,a video of switch backward take-off on skis
+314,a video of flat multi-rotation spin on skis
+315,a video of off-axis cork rotation on skis
+316,a video of double and triple cork ski flip
+317,a video of rodeo and misty inverted ski flip
+318,a video of safety grab and mute grab on skis
+319,a video of tail grab and japan grab on skis
+320,a video of tweaked sustained ski grab in mid-air
+321,a video of high amplitude flight over ski jump
+322,a video of clean forward landing on ski slope
+323,a video of clean switch landing on ski slope
+324,a video of regular stance edge take-off on snowboard
+325,a video of switch stance take-off on snowboard
+326,a video of frontside multi-rotation spin on snowboard
+327,a video of backside multi-rotation spin on snowboard
+328,a video of off-axis cork rotation on snowboard
+329,a video of double and triple cork snowboard flip
+330,a video of rodeo and wildcat inverted snowboard flip
+331,a video of indy grab and mute grab on snowboard
+332,a video of melon grab and stalefish grab on snowboard
+333,a video of nose grab and tail grab on snowboard
+334,a video of high amplitude airtime on snowboard jump
+335,a video of clean stomp landing without revert on snow
+336,a music suitable for springboard hurdle and press take-off
+337,a music suitable for platform armstand balance and take-off
+338,a music suitable for forward and inward diving somersault
+339,a music suitable for backward and reverse diving somersault
+340,a music suitable for mid-air twisting dive rotation
+341,a music suitable for tight tuck body position in diving
+342,a music suitable for closed pike body position in diving
+343,a music suitable for straight body extension in diving
+344,a music suitable for aerial come-out before water entry
+345,a music suitable for vertical rip water entry with minimal splash
+346,a music suitable for synchronized diving take-off and flight trajectory
+347,a music suitable for simultaneous synchronized water entry
+348,a music suitable for high-speed runway approach to springboard
+349,a music suitable for round-off entry onto vaulting springboard
+350,a music suitable for explosive springboard hurdle take-off
+351,a music suitable for pre-flight body alignment to vaulting table
+352,a music suitable for two-hand block and repulsion off vaulting table
+353,a music suitable for post-flight amplitude height and distance
+354,a music suitable for tucked salto rotation in vault post-flight
+355,a music suitable for piked salto rotation in vault post-flight
+356,a music suitable for stretched layout salto in vault post-flight
+357,a music suitable for longitudinal body twisting in vault post-flight
+358,a music suitable for controlled stuck landing on vault mat
+359,a music suitable for landing within centerline corridor bounds
+360,a music suitable for forward approach and pop off ski jump
+361,a music suitable for switch backward take-off on skis
+362,a music suitable for flat multi-rotation spin on skis
+363,a music suitable for off-axis cork rotation on skis
+364,a music suitable for double and triple cork ski flip
+365,a music suitable for rodeo and misty inverted ski flip
+366,a music suitable for safety grab and mute grab on skis
+367,a music suitable for tail grab and japan grab on skis
+368,a music suitable for tweaked sustained ski grab in mid-air
+369,a music suitable for high amplitude flight over ski jump
+370,a music suitable for clean forward landing on ski slope
+371,a music suitable for clean switch landing on ski slope
+372,a music suitable for regular stance edge take-off on snowboard
+373,a music suitable for switch stance take-off on snowboard
+374,a music suitable for frontside multi-rotation spin on snowboard
+375,a music suitable for backside multi-rotation spin on snowboard
+376,a music suitable for off-axis cork rotation on snowboard
+377,a music suitable for double and triple cork snowboard flip
+378,a music suitable for rodeo and wildcat inverted snowboard flip
+379,a music suitable for indy grab and mute grab on snowboard
+380,a music suitable for melon grab and stalefish grab on snowboard
+381,a music suitable for nose grab and tail grab on snowboard
+382,a music suitable for high amplitude airtime on snowboard jump
+383,a music suitable for clean stomp landing without revert on snow
+384,a video of bad action performance without fitting music
+385,a video of bad action performance with fitting music
+386,a video of poor action performance without fitting music
+387,a video of poor action performance with fitting music
+388,a video of fair action performance without fitting music
+389,a video of fair action performance with fitting music
+390,a video of good action performance without fitting music
+391,a video of good action performance with fitting music
+392,a video of excellent action performance without fitting music
+393,a video of excellent action performance with fitting music
+394,a video of perfect action performance without fitting music
+395,a video of perfect action performance with fitting music
+396,a video of bad action performance
+397,a video of poor action performance
+398,a video of fair action performance
+399,a video of good action performance
+400,a video of excellent action performance
+401,a video of perfect action performance
